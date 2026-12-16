@@ -1,5 +1,17 @@
 # Changelog
 
+## Release (2026-12-16)
+
+ember-cp-validations 7.0.1 (patch)
+
+#### :house: Internal
+* `ember-cp-validations`
+  * [#766](https://github.com/adopted-ember-addons/ember-cp-validations/pull/766) ci(publish): publish to npm through OIDC trusted publishing ([@josephdsumner](https://github.com/josephdsumner))
+  * [#767](https://github.com/adopted-ember-addons/ember-cp-validations/pull/767) ci: run CI on Node 22 so Floating Dependencies can start ([@josephdsumner](https://github.com/josephdsumner))
+
+#### Committers: 1
+- Joseph Sumner Temple ([@josephdsumner](https://github.com/josephdsumner))
+
 ## Release (2025-04-17)
 
 ember-cp-validations 7.0.0 (major)
